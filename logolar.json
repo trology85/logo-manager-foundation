@@ -2244,6 +2244,13 @@
     "rev": "rev=1"
   },
   {
+    "name": "EQTV",
+    "url": "https://raw.githubusercontent.com/trology85/logo-manager-foundation/main/logos/eQtv.png",
+    "rev": "rev=1",
+    "createdAt": "2026-11-27T22:37:36.458Z",
+    "updatedAt": "2026-11-27T22:37:36.458Z"
+  },
+  {
     "name": "Equidia PRO1 HD",
     "url": "https://raw.githubusercontent.com/trology85/logo-manager-foundation/main/logos/Equidia PRO1 HD.png",
     "rev": "rev=1"
@@ -5700,9 +5707,23 @@
     "rev": "rev=1"
   },
   {
+    "name": "RAİ 5",
+    "url": "https://raw.githubusercontent.com/trology85/logo-manager-foundation/main/logos/Rai%205.png",
+    "rev": "rev=1",
+    "createdAt": "2026-11-27T22:37:36.458Z",
+    "updatedAt": "2026-11-27T22:37:36.458Z"
+  },
+  {
     "name": "Rai 5 HD",
     "url": "https://raw.githubusercontent.com/trology85/logo-manager-foundation/main/logos/Rai 5 HD.png",
     "rev": "rev=1"
+  },
+  {
+    "name": "RAİ GULP",
+    "url": "https://raw.githubusercontent.com/trology85/logo-manager-foundation/main/logos/Rai%20Gulp.png",
+    "rev": "rev=1",
+    "createdAt": "2026-11-27T22:37:36.458Z",
+    "updatedAt": "2026-11-27T22:37:36.458Z"
   },
   {
     "name": "Rai Gulp HD",
@@ -5715,9 +5736,11 @@
     "rev": "rev=1"
   },
   {
-    "name": "Rai News 24",
-    "url": "https://raw.githubusercontent.com/trology85/logo-manager-foundation/main/logos/Rai News 24.png",
-    "rev": "rev=1"
+    "name": "RAİ NEWS 24",
+    "url": "https://raw.githubusercontent.com/trology85/logo-manager-foundation/main/logos/Rai%20News%2024.png",
+    "rev": "rev=2",
+    "createdAt": "2026-11-27T22:37:36.458Z",
+    "updatedAt": "2026-11-27T22:37:36.458Z"
   },
   {
     "name": "Rai News 24 HD",
@@ -5725,9 +5748,23 @@
     "rev": "rev=1"
   },
   {
+    "name": "RAİ PREMİUM",
+    "url": "https://raw.githubusercontent.com/trology85/logo-manager-foundation/main/logos/Rai%20Premium.png",
+    "rev": "rev=1",
+    "createdAt": "2026-11-27T22:37:36.458Z",
+    "updatedAt": "2026-11-27T22:37:36.458Z"
+  },
+  {
     "name": "Rai Premium HD",
     "url": "https://raw.githubusercontent.com/trology85/logo-manager-foundation/main/logos/Rai Premium HD.png",
     "rev": "rev=1"
+  },
+  {
+    "name": "RAİ RADİO 2 VİSUAL",
+    "url": "https://raw.githubusercontent.com/trology85/logo-manager-foundation/main/logos/Rai%20Radio%202%20Visual.png",
+    "rev": "rev=1",
+    "createdAt": "2026-11-27T22:37:36.458Z",
+    "updatedAt": "2026-11-27T22:37:36.458Z"
   },
   {
     "name": "Rai Scuola HD",
@@ -5735,14 +5772,35 @@
     "rev": "rev=1"
   },
   {
+    "name": "RAİ SPORT",
+    "url": "https://raw.githubusercontent.com/trology85/logo-manager-foundation/main/logos/Rai%20Sport.png",
+    "rev": "rev=1",
+    "createdAt": "2026-11-27T22:37:36.458Z",
+    "updatedAt": "2026-11-27T22:37:36.458Z"
+  },
+  {
     "name": "Rai Sport HD",
     "url": "https://raw.githubusercontent.com/trology85/logo-manager-foundation/main/logos/Rai Sport HD.png",
     "rev": "rev=1"
   },
   {
+    "name": "RAİ STORİA",
+    "url": "https://raw.githubusercontent.com/trology85/logo-manager-foundation/main/logos/Rai%20Storia.png",
+    "rev": "rev=1",
+    "createdAt": "2026-11-27T22:37:36.458Z",
+    "updatedAt": "2026-11-27T22:37:36.458Z"
+  },
+  {
     "name": "Rai Storia HD",
     "url": "https://raw.githubusercontent.com/trology85/logo-manager-foundation/main/logos/Rai Storia HD.png",
     "rev": "rev=1"
+  },
+  {
+    "name": "RAİ YOYO",
+    "url": "https://raw.githubusercontent.com/trology85/logo-manager-foundation/main/logos/Rai%20YoYo.png",
+    "rev": "rev=1",
+    "createdAt": "2026-11-27T22:37:36.458Z",
+    "updatedAt": "2026-11-27T22:37:36.458Z"
   },
   {
     "name": "Rai YoYo HD",
@@ -7624,9 +7682,18 @@
     "rev": "rev=1"
   },
   {
+    "name": "TV5 MONDE INFO",
+    "url": "https://raw.githubusercontent.com/trology85/logo-manager-foundation/main/logos/TV5%20Monde%20Info.png",
+    "rev": "rev=1",
+    "createdAt": "2026-11-27T22:37:36.458Z",
+    "updatedAt": "2026-11-27T22:37:36.458Z"
+  },
+  {
     "name": "TV5MONDE EUROPE",
-    "url": "https://raw.githubusercontent.com/trology85/logo-manager-foundation/main/logos/TV5MONDE EUROPE.png",
-    "rev": "rev=1"
+    "url": "https://raw.githubusercontent.com/trology85/logo-manager-foundation/main/logos/TV5MONDE%20EUROPE.png",
+    "rev": "rev=2",
+    "createdAt": "2026-11-27T22:37:36.458Z",
+    "updatedAt": "2026-11-27T22:37:36.458Z"
   },
   {
     "name": "TV5MONDE EUROPE HD",
